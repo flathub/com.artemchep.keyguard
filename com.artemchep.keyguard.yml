@@ -55,8 +55,8 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://github.com/AChep/keyguard-app/releases/download/r20261217/Keyguard-3.15.0-linux-x86_64.tar.gz
-        sha256: 1eaa99cfa8f731f9cfc5b0331ba5897c80fc59362ef354e0651e96dc52f005bb
+        url: https://github.com/AChep/keyguard-app/releases/download/r20261228/Keyguard-4.0.0-linux-x86_64.tar.gz
+        sha256: 20e0e93653597dc1ff273ccaab9805b98db964330721a764d429a1f8bc287c6f
         x-checker-data:
           type: html
           url: https://api.github.com/repos/AChep/keyguard-app/releases/latest
@@ -64,8 +64,8 @@ modules:
       - type: archive
         only-arches:
           - aarch64
-        url: https://github.com/AChep/keyguard-app/releases/download/r20261217/Keyguard-3.15.0-linux-aarch64.tar.gz
-        sha256: fe174eda978ad9167cef18f4a4ec21b58161ee886858bbe6ed806bfa9192d03c
+        url: https://github.com/AChep/keyguard-app/releases/download/r20261228/Keyguard-4.0.0-linux-aarch64.tar.gz
+        sha256: 5c0bfbed24e386972fde4998c4830c5a02cc8c0ca40d2128c24d5c0097ec9474
         x-checker-data:
           type: html
           url: https://api.github.com/repos/AChep/keyguard-app/releases/latest
